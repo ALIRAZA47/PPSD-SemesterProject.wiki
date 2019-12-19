@@ -39,3 +39,8 @@ Three Different classes were created,
 Data was stored using simple C++ file handling.
 ## Final Words:
 This app is made without User Interface but we will soon make is user interface and will add some more functionalities for now it is a complete working project and can be used for small work and it will work brilliantly.
+## Project Submitted To :
+_Dr Bacha Rehman_
+_Senior Lecturer, Department Computer Science_
+_Namal Institute Mianwali_
+Module : PPSD
