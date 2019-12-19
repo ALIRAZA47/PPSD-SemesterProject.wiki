@@ -33,4 +33,8 @@ Three Different classes were created,
 
 **Person Class**: Containing object of Account class plus Address of next person object.
 
-**Bank Management Class** : First pointer that holds the chain of accounts
+**Bank Management Class** : First pointer that holds the chain of accounts.
+***
+
+Data was stored using simple C++ file handling.
+## Final Words:
