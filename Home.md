@@ -28,9 +28,9 @@ We used Linked Listed (Dynamic Data Structure) for storing data instead of array
 Three Different classes were created,
 
 
-**Account Class **: Containing all the attributes which are required for opening an account i.e name, email , phone number etc.
+**Account Class**: Containing all the attributes which are required for opening an account i.e name, email , phone number etc.
 
 
-**Person Class **: Containing object of Account class plus Address of next person object.
+**Person Class**: Containing object of Account class plus Address of next person object.
 
 **Bank Management Class** : First pointer that holds the chain of accounts
