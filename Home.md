@@ -22,3 +22,10 @@ We also included An Extra option as EasyPaisa provides "**Account options**"  wh
 * Change Name
 * Change Email
 * Change Phone Number
+## Work Details
+As this was a group task and was to check our GitHub usage and to familiarize us with git so we made a repository on GitHub and added everyone as contributor. Main Template was set for coding in Both Code Blocks and Visual Studio and then uploaded on Master branch. Everyone worked in his/her own branch and after completing his/her work pushed on his/her branch with a review and merge request to master to avoid conflicts.
+We used Linked Listed (Dynamic Data Structure) for storing data instead of arrays.
+Three Different classes were created,
+**Account Class : Containing all the attributes which are required for opening an account i.e name, email , phone number etc.
+**Person Class : Containing object of Account class plus Address of next person object.
+**Bank Management Class** : First pointer that holds the chain of accounts
